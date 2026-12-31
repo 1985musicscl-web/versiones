@@ -1,10 +1,24 @@
 {
-  "version": "0.2.15",
+  "version": "0.2.16",
   "fecha": "2026-12-31",
-  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/daw-v0.2.15",
+  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/daw-v0.2.16",
   "novedades": [
-    "New: File > Export > Socials Video records any area of DAW together with your camera (Mac only)",
-    "Frame it in 9:16, 4:5, 1:1 or 16:9: split screen or picture in picture, crop, filters and text",
-    "Export Video for Socials saves an MP4 ready to post"
-  ]
+    "Socials Video: Rumble shakes the camera and DAW with the music, from Light to Extreme (Mac only)",
+    "Each one has its own frequency range: lows can move the camera and hats move DAW",
+    "Fixed: the camera could look stretched. Takes from 0.2.15 are corrected when you open them"
+  ],
+  "paquetes": {
+    "mac": {
+      "sha256": "50d3f1f7053233ae85a4518a9aa24f7af6bd45730040f3991a2ada5a4be6a1e9",
+      "tam": 139504402,
+      "firma": "8c64d968aa15994e3046e58d0eaf35e50e27b7cc89f79641450b59e3e86ea165fd606dff7b5a52bf6e71cf7c1ef3e254c87ff77e72e1031dba9170494d0e630b",
+      "enlace": "https://github.com/1985musicscl-web/versiones/releases/download/daw-v0.2.16/DAW.0.2.16.Universal.dmg"
+    },
+    "windows": {
+      "sha256": "87fa74fddf0c417726b28081fe995796d40f263606cc0c2153085a6a981686b4",
+      "tam": 94855202,
+      "firma": "3b92d04ed974ece03480d109140a74f930ba56b48f37d8d9cb888ceed28984aaa29d6cdbb8836513c2c19799fc4b9a2abf25f2619f75eed53f0d1f9a102da307",
+      "enlace": "https://github.com/1985musicscl-web/versiones/releases/download/daw-v0.2.16/DAW.0.2.16.Windows.exe"
+    }
+  }
 }
