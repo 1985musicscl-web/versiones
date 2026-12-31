@@ -1,0 +1,9 @@
+{
+  "version": "1.2.0",
+  "fecha": "2026-12-31",
+  "enlace": "https://github.com/1985musicscl-web/reuniones-trimex/releases/tag/v1.2.0",
+  "novedades": [
+    "Avisa al abrir cuando hay una versión nueva, con sus novedades",
+    "Puedes actualizar, omitir esa versión o verla la próxima vez"
+  ]
+}
