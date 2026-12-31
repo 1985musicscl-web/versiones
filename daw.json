@@ -1,10 +1,10 @@
 {
-  "version": "0.2.14",
+  "version": "0.2.15",
   "fecha": "2026-12-31",
-  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/daw-v0.2.14",
+  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/daw-v0.2.15",
   "novedades": [
-    "DAW tells you when a new version is out",
-    "Update, skip that version or see it next time",
-    "Redesigned Credits window: click the logo"
+    "New: File > Export > Socials Video records any area of DAW together with your camera (Mac only)",
+    "Frame it in 9:16, 4:5, 1:1 or 16:9: split screen or picture in picture, crop, filters and text",
+    "Export Video for Socials saves an MP4 ready to post"
   ]
 }
