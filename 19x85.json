@@ -1,0 +1,17 @@
+{
+  "version": "0.2.13",
+  "fecha": "2026-12-31",
+  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/19x85-v0.2.13",
+  "novedades": [
+    "Plugins tell you when a new version is out",
+    "Update, skip that version or see it next time"
+  ],
+  "novedades_es": [
+    "Los plugins avisan cuando sale una versión nueva",
+    "Actualiza, sáltala o déjala para la próxima vez"
+  ],
+  "novedades_ru": [
+    "Плагины сообщают о выходе новой версии",
+    "Обновите, пропустите или отложите на потом"
+  ]
+}
