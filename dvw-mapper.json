@@ -1,0 +1,12 @@
+{
+  "version": "0.1.4",
+  "fecha": "2026-12-31",
+  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/dvw-mapper-v0.1.4",
+  "novedades": [
+    "DVW Mapper tells you when a new version is out",
+    "Update, skip that version or see it next time",
+    "It stays quiet while an output is active or in Silent Mode",
+    "Redesigned Credits window: click the logo"
+  ],
+  "aviso": "Projects saved with this version do not open in 0.1.2 or earlier."
+}
