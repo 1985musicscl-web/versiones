@@ -1,24 +1,24 @@
 {
-  "version": "0.2.16",
+  "version": "0.2.17",
   "fecha": "2026-12-31",
-  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/daw-v0.2.16",
+  "enlace": "https://github.com/1985musicscl-web/versiones/releases/tag/daw-v0.2.17",
   "novedades": [
-    "Socials Video: Rumble shakes the camera and DAW with the music, from Light to Extreme (Mac only)",
-    "Each one has its own frequency range: lows can move the camera and hats move DAW",
-    "Fixed: the camera could look stretched. Takes from 0.2.15 are corrected when you open them"
+    "Socials Video: Follow Playhead keeps the playhead centered in the DAW frame, in new takes (Mac only)",
+    "Show plugin windows: choose whether your plugins appear in the recording",
+    "Fixed: the camera could still look stretched. Earlier takes are corrected when you open them"
   ],
   "paquetes": {
     "mac": {
-      "sha256": "50d3f1f7053233ae85a4518a9aa24f7af6bd45730040f3991a2ada5a4be6a1e9",
-      "tam": 139504402,
-      "firma": "8c64d968aa15994e3046e58d0eaf35e50e27b7cc89f79641450b59e3e86ea165fd606dff7b5a52bf6e71cf7c1ef3e254c87ff77e72e1031dba9170494d0e630b",
-      "enlace": "https://github.com/1985musicscl-web/versiones/releases/download/daw-v0.2.16/DAW.0.2.16.Universal.dmg"
+      "sha256": "653a4f4122ffecc2b10e31b577530e60fb8cb19003dba18560a5ce0bed1e2df6",
+      "tam": 139659560,
+      "firma": "5565eb1c90f0071b852207fd6ac801738c779debf7eff3317bfb37a2738ab23a5b4db61930a8b0b0659aa1b6bc429ef169207a9ae63e18cb7d68c205cfffb206",
+      "enlace": "https://github.com/1985musicscl-web/versiones/releases/download/daw-v0.2.17/DAW.0.2.17.Universal.dmg"
     },
     "windows": {
-      "sha256": "87fa74fddf0c417726b28081fe995796d40f263606cc0c2153085a6a981686b4",
-      "tam": 94855202,
-      "firma": "3b92d04ed974ece03480d109140a74f930ba56b48f37d8d9cb888ceed28984aaa29d6cdbb8836513c2c19799fc4b9a2abf25f2619f75eed53f0d1f9a102da307",
-      "enlace": "https://github.com/1985musicscl-web/versiones/releases/download/daw-v0.2.16/DAW.0.2.16.Windows.exe"
+      "sha256": "acd147a4f641dc92fc677b1a0225d847eaf8daec556cad5b4848aae30502ea9d",
+      "tam": 94941786,
+      "firma": "ba88a771f01dbfdb49df7ca521b45478836b6127b9e26d60d38ffaac2d3a4dece292c38211d0597a6240528d24239bb12d4d36a3f12d959fc21e08cb2d87510c",
+      "enlace": "https://github.com/1985musicscl-web/versiones/releases/download/daw-v0.2.17/DAW.0.2.17.Windows.exe"
     }
   }
 }
